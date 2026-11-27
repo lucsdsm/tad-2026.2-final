@@ -1,5 +1,5 @@
 # Ignorar o conteúdo de dados, exceto o arquivo de manutenção da pasta
-/dados/*
+/dados/brutos/*
 !/dados/.gitkeep
 
 # Ambiente virtual e cache do Python
