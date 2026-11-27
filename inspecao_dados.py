@@ -4,7 +4,7 @@ from pathlib import Path
 
 # A pasta de dados fica ao lado deste script. O dicionário também informa a
 # codificação específica de cada arquivo, necessária para interpretar os textos.
-pasta_dados = Path(__file__).resolve().parent / "dados"
+pasta_dados = Path(__file__).resolve().parent / "dados/brutos"
 
 arquivos = {
     "Censo 2022 - Rendimento domiciliar mensal per capita - Municípios.csv": "utf-8-sig",
