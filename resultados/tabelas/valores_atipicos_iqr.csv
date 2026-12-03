@@ -1,0 +1,625 @@
+﻿codigo_ibge;municipio;uf;renda_per_capita_2022;variavel;valor
+5300108;Brasília;DF;2999,18;renda_per_capita_2022;2999,18
+3205309;Vitória;ES;3351,64;renda_per_capita_2022;3351,64
+5208707;Goiânia;GO;2668,8;renda_per_capita_2022;2668,8
+3106200;Belo Horizonte;MG;2748,85;renda_per_capita_2022;2748,85
+3144805;Nova Lima;MG;4299,91;renda_per_capita_2022;4299,91
+4106902;Curitiba;PR;3137,92;renda_per_capita_2022;3137,92
+4115200;Maringá;PR;2646,96;renda_per_capita_2022;2646,96
+4116950;Nova Esperança do Sudoeste;PR;2953,34;renda_per_capita_2022;2953,34
+3303302;Niterói;RJ;3577,32;renda_per_capita_2022;3577,32
+4300703;Anta Gorda;RS;2682,97;renda_per_capita_2022;2682,97
+4305934;Coronel Pilar;RS;2882,39;renda_per_capita_2022;2882,39
+4308706;Gaurama;RS;2655,63;renda_per_capita_2022;2655,63
+4308854;Gentil;RS;2888,72;renda_per_capita_2022;2888,72
+4310009;Ibirubá;RS;2923,72;renda_per_capita_2022;2923,72
+4310462;Ipiranga do Sul;RS;2773,2;renda_per_capita_2022;2773,2
+4312351;Montauri;RS;2821,46;renda_per_capita_2022;2821,46
+4313334;Nova Ramada;RS;3024,38;renda_per_capita_2022;3024,38
+4314134;Paulo Bento;RS;2959,51;renda_per_capita_2022;2959,51
+4314902;Porto Alegre;RS;3203,31;renda_per_capita_2022;3203,31
+4315354;Quinze de Novembro;RS;2866,59;renda_per_capita_2022;2866,59
+4320602;Severiano de Almeida;RS;2745,42;renda_per_capita_2022;2745,42
+4318051;São Domingos do Sul;RS;2785,62;renda_per_capita_2022;2785,62
+4322350;União da Serra;RS;2893,51;renda_per_capita_2022;2893,51
+4322855;Vespasiano Corrêa;RS;3279,07;renda_per_capita_2022;3279,07
+4323408;Vila Maria;RS;2679,6;renda_per_capita_2022;2679,6
+4202008;Balneário Camboriú;SC;3583,85;renda_per_capita_2022;3583,85
+4202099;Barra Bonita;SC;2909,71;renda_per_capita_2022;2909,71
+4205407;Florianópolis;SC;3636,13;renda_per_capita_2022;3636,13
+4206405;Guaraciaba;SC;2834,02;renda_per_capita_2022;2834,02
+4207577;Iomerê;SC;2700,4;renda_per_capita_2022;2700,4
+4208005;Itá;SC;2845,16;renda_per_capita_2022;2845,16
+4209003;Joaçaba;SC;2837,07;renda_per_capita_2022;2837,07
+4209458;Lajeado Grande;SC;2948,12;renda_per_capita_2022;2948,12
+4210555;Marema;SC;3440,45;renda_per_capita_2022;3440,45
+4211405;Nova Erechim;SC;2798,97;renda_per_capita_2022;2798,97
+4212239;Paraíso;SC;2750,48;renda_per_capita_2022;2750,48
+4212700;Petrolândia;SC;3308,39;renda_per_capita_2022;3308,39
+4217758;Sul Brasil;SC;3151,9;renda_per_capita_2022;3151,9
+4216255;São João do Oeste;SC;3215,69;renda_per_capita_2022;3215,69
+4218756;Tunápolis;SC;3288,15;renda_per_capita_2022;3288,15
+3509502;Campinas;SP;2678,6;renda_per_capita_2022;2678,6
+3525904;Jundiaí;SP;2774,36;renda_per_capita_2022;2774,36
+3536505;Paulínia;SP;2680,07;renda_per_capita_2022;2680,07
+3547304;Santana de Parnaíba;SP;3465,07;renda_per_capita_2022;3465,07
+3548500;Santos;SP;3237,52;renda_per_capita_2022;3237,52
+3548807;São Caetano do Sul;SP;3884,58;renda_per_capita_2022;3884,58
+3550308;São Paulo;SP;2713,36;renda_per_capita_2022;2713,36
+3556206;Valinhos;SP;3127,28;renda_per_capita_2022;3127,28
+3556701;Vinhedo;SP;3247,77;renda_per_capita_2022;3247,77
+3500600;Águas de São Pedro;SP;2932,68;renda_per_capita_2022;2932,68
+1200427;Rodrigues Alves;AC;633,26;variacao_lula_pp;2,971462940897201
+1300060;Amaturá;AM;556,4;variacao_lula_pp;2,714181821529337
+2904704;Buerarema;BA;880,8;variacao_lula_pp;4,583774257305215
+2915403;Itaju do Colônia;BA;793,34;variacao_lula_pp;5,289583947670266
+2918555;Jussari;BA;788,28;variacao_lula_pp;4,165016922513971
+2923902;Pau Brasil;BA;791,71;variacao_lula_pp;5,533782104448726
+2929354;São José da Vitória;BA;764,56;variacao_lula_pp;3,0518721267040405
+2312908;Sobral;CE;1013,74;variacao_lula_pp;4,2041279033715
+5201454;Aparecida do Rio Doce;GO;1436,79;variacao_lula_pp;-14,410331239357198
+5201504;Aporé;GO;1507,57;variacao_lula_pp;-14,679415165927349
+5203203;Barro Alto;GO;1311,55;variacao_lula_pp;-14,40810965279066
+5204250;Cachoeira Dourada;GO;1531,74;variacao_lula_pp;-15,092188206546574
+5206800;Damolândia;GO;1029,48;variacao_lula_pp;-16,646908883712797
+5206909;Davinópolis;GO;1201,26;variacao_lula_pp;-15,751168866886687
+5207253;Doverlândia;GO;1501,93;variacao_lula_pp;-15,141647414619058
+5209150;Gouvelândia;GO;1288,3;variacao_lula_pp;-14,95539199168099
+5209408;Guarani de Goiás;GO;916,72;variacao_lula_pp;-24,532761040646506
+5209457;Guarinos;GO;1100,76;variacao_lula_pp;-14,195616780141236
+5209903;Iaciara;GO;919,34;variacao_lula_pp;-16,305577767586307
+5209937;Inaciolândia;GO;1249,96;variacao_lula_pp;-14,358485487682408
+5210562;Itaguari;GO;1331,54;variacao_lula_pp;-14,514947418173222
+5212105;Joviânia;GO;1785,45;variacao_lula_pp;-14,493765314953869
+5212600;Mairipotaba;GO;1624,03;variacao_lula_pp;-16,404088141184662
+5212956;Matrinchã;GO;1160,03;variacao_lula_pp;-14,560746080541186
+5214705;Nova América;GO;1100,11;variacao_lula_pp;-15,137582723789613
+5214838;Nova Crixás;GO;1606,5;variacao_lula_pp;-14,731193624894289
+5214903;Nova Roma;GO;1060,47;variacao_lula_pp;-21,349262391207567
+5215306;Orizona;GO;1855,19;variacao_lula_pp;-14,206611137697944
+5215504;Ouvidor;GO;1528,14;variacao_lula_pp;-15,891159235441833
+5216452;Perolândia;GO;1469,08;variacao_lula_pp;-15,420015406638385
+5216908;Pilar de Goiás;GO;1090,5;variacao_lula_pp;-14,497614023080281
+5217203;Piranhas;GO;1598,1;variacao_lula_pp;-14,425180935596476
+5217708;Pontalina;GO;1692,99;variacao_lula_pp;-14,703365172680197
+5218052;Porteirão;GO;1696,91;variacao_lula_pp;-14,610454835455222
+5219712;Santo Antônio da Barra;GO;1279,99;variacao_lula_pp;-17,716082071787753
+5219803;São Domingos;GO;952,58;variacao_lula_pp;-16,83222198355945
+5220058;São João da Paraúna;GO;1629,3;variacao_lula_pp;-14,24691577580484
+5220264;São Miguel do Passa Quatro;GO;1824,82;variacao_lula_pp;-16,89428388725485
+5221304;Três Ranchos;GO;1577,47;variacao_lula_pp;-14,638554216867476
+5222203;Vila Boa;GO;884,85;variacao_lula_pp;-14,492777884876702
+5222302;Vila Propício;GO;1212,43;variacao_lula_pp;-14,353830586826085
+2112001;Tasso Fragoso;MA;889,15;variacao_lula_pp;-14,373246779218555
+3109808;Cachoeira Dourada;MG;1536,12;variacao_lula_pp;-15,828126740171506
+5101209;Araguainha;MT;1663,95;variacao_lula_pp;-14,390264390264392
+1500701;Anajás;PA;524,25;variacao_lula_pp;2,722561974431386
+1504000;Limoeiro do Ajuru;PA;463,89;variacao_lula_pp;4,245044347877851
+1506302;Salvaterra;PA;723,4;variacao_lula_pp;3,1486915494652123
+1507805;Senador José Porfírio;PA;627,7;variacao_lula_pp;-16,51391822634146
+2201150;Baixa Grande do Ribeiro;PI;816,19;variacao_lula_pp;-15,239528563412343
+2207934;Pedro Laurentino;PI;630,74;variacao_lula_pp;4,801517350285309
+2210300;São Julião;PI;844,95;variacao_lula_pp;7,789843502098037
+4103024;Boa Esperança do Iguaçu;PR;2185,28;variacao_lula_pp;-14,651028752881814
+4103958;Campina do Simão;PR;1316,21;variacao_lula_pp;-16,725193312391156
+4115739;Mato Rico;PR;1179,56;variacao_lula_pp;-14,215429483121682
+4119251;Pinhal de São Bento;PR;1639,07;variacao_lula_pp;-14,284307304913767
+4120150;Porto Barreiro;PR;1915,74;variacao_lula_pp;-15,033581928767774
+4125100;São João do Triunfo;PR;1474,27;variacao_lula_pp;-20,759547098050554
+1400456;Pacaraima;RR;578,04;variacao_lula_pp;4,439480149918602
+4300505;Alpestre;RS;2094,44;variacao_lula_pp;-14,371929824561406
+4301206;Arroio do Tigre;RS;1519,14;variacao_lula_pp;-14,761475604849103
+4302006;Barros Cassal;RS;1364,7;variacao_lula_pp;-18,750612459106797
+4301750;Barão do Triunfo;RS;1185,44;variacao_lula_pp;-15,2738259917903
+4302451;Boqueirão do Leão;RS;1647,73;variacao_lula_pp;-15,668038556528227
+4304614;Canudos do Vale;RS;1812,7;variacao_lula_pp;-20,858995549904634
+4304853;Carlos Gomes;RS;1475,2;variacao_lula_pp;-15,381930419540453
+4305173;Cerro Grande do Sul;RS;1300,87;variacao_lula_pp;-15,052266962351283
+4305447;Chuvisca;RS;1608,16;variacao_lula_pp;-14,828232508641253
+4305975;Coxilha;RS;1655,79;variacao_lula_pp;-15,771682808388274
+4306320;Derrubadas;RS;1783,0;variacao_lula_pp;-14,872444911028659
+4306502;Dom Feliciano;RS;1327,63;variacao_lula_pp;-18,623839743927768
+4307815;Estrela Velha;RS;1666,27;variacao_lula_pp;-14,199091483474977
+4309159;Gramado Xavier;RS;1202,09;variacao_lula_pp;-17,218482972552884
+4309571;Herveiras;RS;1484,1;variacao_lula_pp;-24,10296157006021
+4309753;Ibarama;RS;1515,91;variacao_lula_pp;-19,40389915280188
+4310579;Itapuca;RS;2035,46;variacao_lula_pp;-14,895835701564923
+4311130;Jari;RS;1331,59;variacao_lula_pp;-17,225933341080847
+4311239;Lagoa Bonita do Sul;RS;1502,05;variacao_lula_pp;-19,355447536420392
+4311254;Lagoão;RS;1280,03;variacao_lula_pp;-19,51832553545765
+4311601;Liberato Salzano;RS;1705,05;variacao_lula_pp;-15,415830285432982
+4311734;Mampituba;RS;1297,67;variacao_lula_pp;-16,69698170530347
+4313441;Novo Tiradentes;RS;1617,01;variacao_lula_pp;-14,687897077509533
+4313805;Palmitinho;RS;1562,57;variacao_lula_pp;-14,482711687246244
+4314068;Passa Sete;RS;1266,84;variacao_lula_pp;-22,398929382839
+4317558;Santo Antônio do Palma;RS;2000,81;variacao_lula_pp;-17,1727980028205
+4320263;Segredo;RS;1663,32;variacao_lula_pp;-15,584331206432516
+4320578;Sete de Setembro;RS;1435,27;variacao_lula_pp;-15,00356511867156
+4320677;Sinimbu;RS;1313,34;variacao_lula_pp;-16,876386942012505
+4320453;Sério;RS;1799,08;variacao_lula_pp;-15,718748886592799
+4322152;Tunas;RS;1340,45;variacao_lula_pp;-15,84886664749682
+4322525;Vale Verde;RS;1263,82;variacao_lula_pp;-14,299437354192406
+4322533;Vale do Sol;RS;1538,7;variacao_lula_pp;-17,656685639760877
+4323507;Vista Alegre;RS;2168,24;variacao_lula_pp;-17,245852946381568
+4205357;Flor do Sertão;SC;2168,65;variacao_lula_pp;-15,304186250407867
+4210308;Major Vieira;SC;1244,76;variacao_lula_pp;-14,463153224785472
+4215356;Saltinho;SC;1583,41;variacao_lula_pp;-14,859853311198655
+3522653;Itapirapuã Paulista;SP;1084,01;variacao_lula_pp;-16,207092422712037
+1703842;Campos Lindos;TO;912,29;variacao_lula_pp;-15,788266240810778
+1703909;Caseara;TO;1047,86;variacao_lula_pp;-14,174445005045413
+1200427;Rodrigues Alves;AC;633,26;variacao_adversarios_pp;-1,851958527373725
+1301704;Humaitá;AM;871,32;variacao_adversarios_pp;13,846335710513614
+1302108;Japurá;AM;823,6;variacao_adversarios_pp;13,630267950072415
+1302306;Jutaí;AM;566,68;variacao_adversarios_pp;16,638468354295245
+2915403;Itaju do Colônia;BA;793,34;variacao_adversarios_pp;-3,53645040885408
+2918555;Jussari;BA;788,28;variacao_adversarios_pp;-1,7633115479387236
+2923902;Pau Brasil;BA;791,71;variacao_adversarios_pp;-3,0775483654304736
+2305308;Ibiapina;CE;692,97;variacao_adversarios_pp;13,668241457900308
+2313955;Varjota;CE;702,29;variacao_adversarios_pp;13,32930889880604
+5200159;Adelândia;GO;1490,18;variacao_adversarios_pp;-3,7398580121703873
+5201306;Anicuns;GO;1473,21;variacao_adversarios_pp;-1,9415493393427496
+5203609;Brazabrantes;GO;1266,06;variacao_adversarios_pp;-2,207991185938816
+5203939;Buriti de Goiás;GO;1419,51;variacao_adversarios_pp;-4,879870307291569
+5208400;Goianápolis;GO;1280,32;variacao_adversarios_pp;-1,7574177042006482
+5209705;Hidrolândia;GO;1626,34;variacao_adversarios_pp;-4,100056649789835
+5212055;Jesúpolis;GO;1290,01;variacao_adversarios_pp;-3,1000079611668383
+5212501;Luziânia;GO;1154,28;variacao_adversarios_pp;-2,5376600768306616
+5213855;Morro Agudo de Goiás;GO;1081,81;variacao_adversarios_pp;-2,653699066255129
+5214101;Mutunópolis;GO;1101,7;variacao_adversarios_pp;-5,001837671856997
+5214705;Nova América;GO;1100,11;variacao_adversarios_pp;-3,8882472639278447
+5218706;Rianápolis;GO;1482,64;variacao_adversarios_pp;-1,9659655965348932
+5220157;São Luiz do Norte;GO;1233,48;variacao_adversarios_pp;-3,7155059304446922
+5222302;Vila Propício;GO;1212,43;variacao_adversarios_pp;-4,539740220922894
+5101209;Araguainha;MT;1663,95;variacao_adversarios_pp;14,630189630189626
+1500859;Anapu;PA;765,01;variacao_adversarios_pp;13,864483820182066
+1506195;Rurópolis;PA;731,95;variacao_adversarios_pp;14,594579333625482
+1507805;Senador José Porfírio;PA;627,7;variacao_adversarios_pp;18,16602327465082
+2609501;Nazaré da Mata;PE;908,93;variacao_adversarios_pp;-1,876393658654436
+2201150;Baixa Grande do Ribeiro;PI;816,19;variacao_adversarios_pp;13,656144627087215
+2207934;Pedro Laurentino;PI;630,74;variacao_adversarios_pp;-4,07840924835871
+2210300;São Julião;PI;844,95;variacao_adversarios_pp;-6,691737555542716
+4115739;Mato Rico;PR;1179,56;variacao_adversarios_pp;14,091135168653999
+4120150;Porto Barreiro;PR;1915,74;variacao_adversarios_pp;13,288297260843088
+4125100;São João do Triunfo;PR;1474,27;variacao_adversarios_pp;17,84632337239318
+2413409;Serra Negra do Norte;RN;966,15;variacao_adversarios_pp;13,48008091579846
+1400407;Normandia;RR;486,61;variacao_adversarios_pp;-2,2560860311732682
+1400456;Pacaraima;RR;578,04;variacao_adversarios_pp;-3,3443135933263193
+1400704;Uiramutã;RR;288,65;variacao_adversarios_pp;-1,7722528960801114
+4300471;Almirante Tamandaré do Sul;RS;2128,82;variacao_adversarios_pp;13,48823274356534
+4300505;Alpestre;RS;2094,44;variacao_adversarios_pp;15,780392156862746
+4300638;Amaral Ferrador;RS;1018,29;variacao_adversarios_pp;15,395452023412957
+4300646;Ametista do Sul;RS;1500,41;variacao_adversarios_pp;13,506458539474835
+4301206;Arroio do Tigre;RS;1519,14;variacao_adversarios_pp;15,081086014820947
+4301958;Barra Funda;RS;1991,52;variacao_adversarios_pp;13,487098657326328
+4302006;Barros Cassal;RS;1364,7;variacao_adversarios_pp;19,935010214069372
+4301750;Barão do Triunfo;RS;1185,44;variacao_adversarios_pp;15,922568047262878
+4302220;Boa Vista do Cadeado;RS;2133,19;variacao_adversarios_pp;13,537142269797222
+4302451;Boqueirão do Leão;RS;1647,73;variacao_adversarios_pp;15,65271751136833
+4303400;Caiçara;RS;2241,76;variacao_adversarios_pp;13,377168230465301
+4304101;Campos Borges;RS;1859,44;variacao_adversarios_pp;13,968056116746205
+4304614;Canudos do Vale;RS;1812,7;variacao_adversarios_pp;16,869167196439918
+4304697;Capitão;RS;1761,46;variacao_adversarios_pp;14,190890438748802
+4304671;Capivari do Sul;RS;1622,38;variacao_adversarios_pp;14,403434570395483
+4304853;Carlos Gomes;RS;1475,2;variacao_adversarios_pp;13,672827039591517
+4304952;Caseiros;RS;1774,11;variacao_adversarios_pp;13,459821647386974
+4305173;Cerro Grande do Sul;RS;1300,87;variacao_adversarios_pp;15,659999012723866
+4305405;Chiapetta;RS;1954,81;variacao_adversarios_pp;13,920956664855403
+4305702;Condor;RS;1895,81;variacao_adversarios_pp;13,346940884663077
+4305975;Coxilha;RS;1655,79;variacao_adversarios_pp;13,843977568238984
+4306320;Derrubadas;RS;1783,0;variacao_adversarios_pp;16,787501949780648
+4306502;Dom Feliciano;RS;1327,63;variacao_adversarios_pp;16,968871242276236
+4307054;Ernestina;RS;1833,01;variacao_adversarios_pp;13,949450972211302
+4307815;Estrela Velha;RS;1666,27;variacao_adversarios_pp;15,44423294394388
+4309159;Gramado Xavier;RS;1202,09;variacao_adversarios_pp;16,914800629701723
+4309571;Herveiras;RS;1484,1;variacao_adversarios_pp;21,60676235299168
+4309753;Ibarama;RS;1515,91;variacao_adversarios_pp;17,651427425003433
+4310579;Itapuca;RS;2035,46;variacao_adversarios_pp;13,92095790231518
+4310751;Ivorá;RS;1960,11;variacao_adversarios_pp;17,002015125581167
+4310876;Jacuizinho;RS;1148,0;variacao_adversarios_pp;13,358535784169824
+4311122;Jaquirana;RS;1058,77;variacao_adversarios_pp;13,710354052246522
+4311130;Jari;RS;1331,59;variacao_adversarios_pp;17,09379149790807
+4311239;Lagoa Bonita do Sul;RS;1502,05;variacao_adversarios_pp;16,710254331167278
+4311254;Lagoão;RS;1280,03;variacao_adversarios_pp;16,437426004596425
+4311601;Liberato Salzano;RS;1705,05;variacao_adversarios_pp;15,255171412442266
+4311734;Mampituba;RS;1297,67;variacao_adversarios_pp;15,401261475463969
+4312104;Mata;RS;1543,63;variacao_adversarios_pp;14,457423246389105
+4312179;Mato Queimado;RS;1352,71;variacao_adversarios_pp;13,911708311385986
+4312955;Nova Boa Vista;RS;2487,62;variacao_adversarios_pp;14,343216497858208
+4313102;Nova Palma;RS;1829,37;variacao_adversarios_pp;14,147803398011654
+4313441;Novo Tiradentes;RS;1617,01;variacao_adversarios_pp;15,519985671415824
+4313805;Palmitinho;RS;1562,57;variacao_adversarios_pp;14,010715145964951
+4314068;Passa Sete;RS;1266,84;variacao_adversarios_pp;22,071623458134923
+4314456;Pinhal;RS;1426,23;variacao_adversarios_pp;13,860857351934463
+4314472;Pinhal Grande;RS;2173,71;variacao_adversarios_pp;13,94976575324489
+4314787;Ponte Preta;RS;2431,26;variacao_adversarios_pp;14,734010064663465
+4315156;Progresso;RS;1524,47;variacao_adversarios_pp;13,312786538149595
+4315958;Rolador;RS;1225,08;variacao_adversarios_pp;13,490703190756747
+4316436;Saldanha Marinho;RS;1873,11;variacao_adversarios_pp;13,862833580165741
+4316733;Santa Cecília do Sul;RS;2248,46;variacao_adversarios_pp;13,464480144283755
+4317558;Santo Antônio do Palma;RS;2000,81;variacao_adversarios_pp;15,116557369202049
+4320263;Segredo;RS;1663,32;variacao_adversarios_pp;15,269489394259672
+4320578;Sete de Setembro;RS;1435,27;variacao_adversarios_pp;14,20199071702477
+4320677;Sinimbu;RS;1313,34;variacao_adversarios_pp;13,91666886519895
+4320800;Soledade;RS;1773,11;variacao_adversarios_pp;13,483240315636259
+4318101;São Francisco de Assis;RS;1663,89;variacao_adversarios_pp;13,834932886783598
+4318457;São José das Missões;RS;1309,27;variacao_adversarios_pp;14,754355734936802
+4318499;São José do Inhacorá;RS;1809,63;variacao_adversarios_pp;14,243042023810858
+4318424;São João da Urtiga;RS;2185,87;variacao_adversarios_pp;13,294605791496458
+4320453;Sério;RS;1799,08;variacao_adversarios_pp;15,708023063859102
+4321352;Tavares;RS;1361,72;variacao_adversarios_pp;13,468617982195305
+4321832;Três Forquilhas;RS;1413,66;variacao_adversarios_pp;13,577644528635112
+4322152;Tunas;RS;1340,45;variacao_adversarios_pp;15,805980569091226
+4322525;Vale Verde;RS;1263,82;variacao_adversarios_pp;14,539412056013987
+4322533;Vale do Sol;RS;1538,7;variacao_adversarios_pp;15,9732265771365
+4323507;Vista Alegre;RS;2168,24;variacao_adversarios_pp;16,97834395248647
+4323705;Vista Gaúcha;RS;2018,17;variacao_adversarios_pp;14,068441839517085
+4301552;Áurea;RS;1517,58;variacao_adversarios_pp;13,390159258852968
+4202875;Brunópolis;SC;1449,82;variacao_adversarios_pp;14,568041237113405
+4205175;Entre Rios;SC;1241,72;variacao_adversarios_pp;13,847768818282717
+4205555;Frei Rogério;SC;1788,63;variacao_adversarios_pp;16,584065644160617
+4210308;Major Vieira;SC;1244,76;variacao_adversarios_pp;17,338993846706707
+4219150;Vargem;SC;1330,09;variacao_adversarios_pp;14,755167746870768
+3505351;Barra do Chapéu;SP;888,5;variacao_adversarios_pp;15,699424532694579
+3522653;Itapirapuã Paulista;SP;1084,01;variacao_adversarios_pp;17,32841566416458
+1703842;Campos Lindos;TO;912,29;variacao_adversarios_pp;14,081645907201825
+1200138;Bujari;AC;709,71;variacao_demais_pp;-4,036550336484293
+1200351;Marechal Thaumaturgo;AC;516,91;variacao_demais_pp;-4,5863480777273775
+1200393;Porto Walter;AC;603,27;variacao_demais_pp;-7,828339445666808
+2700805;Belém;AL;785,36;variacao_demais_pp;-3,4740435346103213
+2701100;Branquinha;AL;590,5;variacao_demais_pp;-3,6615505013744905
+2701209;Cacimbinhas;AL;674,58;variacao_demais_pp;-5,239439523173889
+2701803;Carneiros;AL;607,69;variacao_demais_pp;-3,6733864981486812
+2702553;Estrela de Alagoas;AL;603,82;variacao_demais_pp;-3,5406013128785405
+2703007;Ibateguara;AL;666,04;variacao_demais_pp;-3,507670925026536
+2705408;Monteirópolis;AL;635,08;variacao_demais_pp;-4,477823592294434
+2706208;Palestina;AL;726,16;variacao_demais_pp;-3,7802473228379387
+2707800;Roteiro;AL;665,34;variacao_demais_pp;-3,5410116841068
+2709202;Traipu;AL;599,73;variacao_demais_pp;-3,482126365830214
+1301803;Ipixuna;AM;508,99;variacao_demais_pp;-3,608631703192702
+1302108;Japurá;AM;823,6;variacao_demais_pp;-3,478568413187868
+1302306;Jutaí;AM;566,68;variacao_demais_pp;-3,8420436989963593
+1600303;Macapá;AP;1313,17;variacao_demais_pp;-3,5988191519780184
+2300309;Acopiara;CE;758,47;variacao_demais_pp;-3,9863006416582136
+2300507;Alcântaras;CE;753,79;variacao_demais_pp;-6,3190778914391545
+2301802;Baixio;CE;660,22;variacao_demais_pp;-3,614825145667319
+2302057;Barroquinha;CE;509,21;variacao_demais_pp;-4,106970186017212
+2302305;Bela Cruz;CE;621,73;variacao_demais_pp;-4,668296717076747
+2302602;Camocim;CE;731,25;variacao_demais_pp;-6,5266650151550225
+2303105;Cariré;CE;608,07;variacao_demais_pp;-3,991455818246293
+2303659;Catunda;CE;659,33;variacao_demais_pp;-3,9784419384838876
+2303808;Cedro;CE;857,12;variacao_demais_pp;-4,020081089989695
+2304004;Coreaú;CE;656,99;variacao_demais_pp;-5,427391810240387
+2304103;Crateús;CE;920,1;variacao_demais_pp;-3,726669419007513
+2304350;Forquilha;CE;727,41;variacao_demais_pp;-8,981445564869725
+2304400;Fortaleza;CE;1668,98;variacao_demais_pp;-4,451070438830144
+2304509;Frecheirinha;CE;822,31;variacao_demais_pp;-4,072014604847626
+2304905;Groaíras;CE;753,78;variacao_demais_pp;-5,369365963000691
+2305209;Hidrolândia;CE;659,36;variacao_demais_pp;-4,752697407903535
+2305308;Ibiapina;CE;692,97;variacao_demais_pp;-4,888829017341063
+2306504;Itapiúna;CE;597,58;variacao_demais_pp;-3,6744227705414
+2306553;Itarema;CE;642,63;variacao_demais_pp;-4,035905745254973
+2307502;Lavras da Mangabeira;CE;677,99;variacao_demais_pp;-4,619560373289421
+2307809;Marco;CE;584,74;variacao_demais_pp;-3,763748568045422
+2308005;Massapê;CE;652,16;variacao_demais_pp;-5,470048020451221
+2308203;Meruoca;CE;752,71;variacao_demais_pp;-7,345983429466555
+2308807;Moraújo;CE;763,44;variacao_demais_pp;-3,555546348469782
+2309003;Mucambo;CE;730,44;variacao_demais_pp;-3,549378675352104
+2309904;Pacujá;CE;723,25;variacao_demais_pp;-3,8726699280497616
+2310001;Palhano;CE;838,31;variacao_demais_pp;-5,219987880557157
+2310951;Pires Ferreira;CE;651,65;variacao_demais_pp;-4,81547279702282
+2311702;Reriutaba;CE;724,54;variacao_demais_pp;-4,539298501459506
+2311959;Salitre;CE;544,51;variacao_demais_pp;-5,72412803676197
+2312205;Santa Quitéria;CE;770,52;variacao_demais_pp;-4,317472857111764
+2312700;Senador Pompeu;CE;781,3;variacao_demais_pp;-4,914890427848759
+2312908;Sobral;CE;1013,74;variacao_demais_pp;-13,277697287190637
+2312502;São João do Jaguaribe;CE;939,84;variacao_demais_pp;-4,023578714683736
+2313203;Tamboril;CE;688,17;variacao_demais_pp;-4,9505455941046845
+2313302;Tauá;CE;831,53;variacao_demais_pp;-6,267969005434487
+2313609;Ubajara;CE;785,04;variacao_demais_pp;-6,438148613500828
+2313708;Umari;CE;629,05;variacao_demais_pp;-5,323827175886954
+2313955;Varjota;CE;702,29;variacao_demais_pp;-13,564796852797187
+2314102;Viçosa do Ceará;CE;548,18;variacao_demais_pp;-3,762313115759753
+5200050;Abadia de Goiás;GO;1180,2;variacao_demais_pp;11,358383367003334
+5200100;Abadiânia;GO;1120,29;variacao_demais_pp;7,867737302816966
+5200159;Adelândia;GO;1490,18;variacao_demais_pp;9,082354706395872
+5200308;Alexânia;GO;1299,21;variacao_demais_pp;7,701014309902725
+5200555;Alto Horizonte;GO;1527,35;variacao_demais_pp;7,757037429535828
+5200605;Alto Paraíso de Goiás;GO;1767,85;variacao_demais_pp;6,969553859375931
+5200803;Alvorada do Norte;GO;1143,51;variacao_demais_pp;7,341649283552698
+5200829;Amaralina;GO;1184,95;variacao_demais_pp;9,010673679263515
+5200852;Americano do Brasil;GO;914,55;variacao_demais_pp;8,264497545831421
+5200902;Amorinópolis;GO;1484,2;variacao_demais_pp;5,846135093416945
+5201207;Anhanguera;GO;1518,8;variacao_demais_pp;5,490433539924831
+5201306;Anicuns;GO;1473,21;variacao_demais_pp;10,186376160011768
+5201108;Anápolis;GO;1723,02;variacao_demais_pp;5,983288365201997
+5201405;Aparecida de Goiânia;GO;1417,33;variacao_demais_pp;8,457714181906047
+5201454;Aparecida do Rio Doce;GO;1436,79;variacao_demais_pp;3,882402083383049
+5201504;Aporé;GO;1507,57;variacao_demais_pp;11,974004766843972
+5201702;Aragarças;GO;1333,37;variacao_demais_pp;3,630803707441885
+5201801;Aragoiânia;GO;1165,08;variacao_demais_pp;10,122635687949893
+5202155;Araguapaz;GO;1306,11;variacao_demais_pp;7,679512532753252
+5201603;Araçu;GO;1368,99;variacao_demais_pp;9,834977104744775
+5202353;Arenópolis;GO;1335,2;variacao_demais_pp;4,5709386165068295
+5202502;Aruanã;GO;1469,3;variacao_demais_pp;12,451956365120147
+5202601;Aurilândia;GO;1491,47;variacao_demais_pp;5,469622328363774
+5202809;Avelinópolis;GO;1395,39;variacao_demais_pp;7,850624714528737
+5203104;Baliza;GO;1183,7;variacao_demais_pp;5,358098574417361
+5203203;Barro Alto;GO;1311,55;variacao_demais_pp;12,496435019321297
+5203302;Bela Vista de Goiás;GO;1637,71;variacao_demais_pp;10,592439994451999
+5203401;Bom Jardim de Goiás;GO;1367,26;variacao_demais_pp;4,394399533700312
+5203500;Bom Jesus de Goiás;GO;1447,48;variacao_demais_pp;3,9954345480764424
+5203559;Bonfinópolis;GO;1337,45;variacao_demais_pp;9,018978881656869
+5203575;Bonópolis;GO;1200,67;variacao_demais_pp;9,246189612559142
+5203609;Brazabrantes;GO;1266,06;variacao_demais_pp;9,88395790544218
+5203807;Britânia;GO;1469,56;variacao_demais_pp;6,433764262097264
+5203906;Buriti Alegre;GO;1463,96;variacao_demais_pp;6,087781531804543
+5203939;Buriti de Goiás;GO;1419,51;variacao_demais_pp;12,956957321626987
+5204003;Cabeceiras;GO;1170,16;variacao_demais_pp;4,89419291829575
+5204102;Cachoeira Alta;GO;1562,18;variacao_demais_pp;6,7502575292419404
+5204250;Cachoeira Dourada;GO;1531,74;variacao_demais_pp;6,295317586500931
+5204201;Cachoeira de Goiás;GO;1196,62;variacao_demais_pp;6,0053248302185285
+5204409;Caiapônia;GO;1652,4;variacao_demais_pp;5,159406372971962
+5204508;Caldas Novas;GO;1596,14;variacao_demais_pp;6,756671838662467
+5204557;Caldazinha;GO;1384,25;variacao_demais_pp;11,823539038279122
+5204607;Campestre de Goiás;GO;1348,84;variacao_demais_pp;9,327879881327174
+5204656;Campinaçu;GO;1225,94;variacao_demais_pp;5,972588960140827
+5204706;Campinorte;GO;1364,05;variacao_demais_pp;7,309308259185867
+5204805;Campo Alegre de Goiás;GO;1503,15;variacao_demais_pp;4,289292630836044
+5204854;Campo Limpo de Goiás;GO;1141,62;variacao_demais_pp;12,180099964493488
+5204904;Campos Belos;GO;1105,23;variacao_demais_pp;9,913356259854922
+5204953;Campos Verdes;GO;1092,31;variacao_demais_pp;5,543302906899589
+5205000;Carmo do Rio Verde;GO;1138,24;variacao_demais_pp;5,502406516105147
+5205109;Catalão;GO;1978,99;variacao_demais_pp;6,9010105440823155
+5205208;Caturaí;GO;1173,84;variacao_demais_pp;7,216711825307534
+5205307;Cavalcante;GO;992,49;variacao_demais_pp;6,910532517192448
+5205406;Ceres;GO;1905,87;variacao_demais_pp;6,184281219041028
+5205455;Cezarina;GO;1470,53;variacao_demais_pp;7,412629219080832
+5205497;Cidade Ocidental;GO;1257,39;variacao_demais_pp;6,135420182973885
+5205513;Cocalzinho de Goiás;GO;1124,98;variacao_demais_pp;7,906675464723432
+5205521;Colinas do Sul;GO;1094,18;variacao_demais_pp;10,172541689118912
+5205901;Corumbaíba;GO;1501,21;variacao_demais_pp;5,877581795812186
+5205802;Corumbá de Goiás;GO;1266,95;variacao_demais_pp;7,940761424367979
+5206206;Cristalina;GO;1347,24;variacao_demais_pp;4,104657561071111
+5206305;Cristianópolis;GO;1545,25;variacao_demais_pp;13,993272960312424
+5206404;Crixás;GO;1438,23;variacao_demais_pp;10,372344754308003
+5206503;Cromínia;GO;1625,46;variacao_demais_pp;6,335288000660755
+5206602;Cumari;GO;1392,56;variacao_demais_pp;4,733019199937434
+5205703;Córrego do Ouro;GO;1696,12;variacao_demais_pp;8,164683770988848
+5206701;Damianópolis;GO;914,23;variacao_demais_pp;3,13768727044825
+5206800;Damolândia;GO;1029,48;variacao_demais_pp;13,996547173378413
+5206909;Davinópolis;GO;1201,26;variacao_demais_pp;5,674610730303801
+5207105;Diorama;GO;1362,3;variacao_demais_pp;4,881232698912257
+5208301;Divinópolis de Goiás;GO;988,81;variacao_demais_pp;8,937189137496738
+5207253;Doverlândia;GO;1501,93;variacao_demais_pp;8,713121551579317
+5207352;Edealina;GO;1467,35;variacao_demais_pp;6,121333036787089
+5207402;Edéia;GO;1592,09;variacao_demais_pp;5,8020380558937195
+5207501;Estrela do Norte;GO;1317,6;variacao_demais_pp;10,450710550448065
+5207535;Faina;GO;1212,29;variacao_demais_pp;7,886552478304679
+5207600;Fazenda Nova;GO;1503,77;variacao_demais_pp;8,768956538967768
+5207808;Firminópolis;GO;1777,07;variacao_demais_pp;8,160257455298817
+5207907;Flores de Goiás;GO;911,08;variacao_demais_pp;10,908268443783015
+5208004;Formosa;GO;1553,54;variacao_demais_pp;7,911203640036595
+5208103;Formoso;GO;1442,82;variacao_demais_pp;5,141049001515842
+5208152;Gameleira de Goiás;GO;1420,81;variacao_demais_pp;7,397251399000655
+5208509;Goiandira;GO;1519,4;variacao_demais_pp;5,643628446384511
+5208806;Goianira;GO;1135,58;variacao_demais_pp;8,696516738859351
+5208400;Goianápolis;GO;1280,32;variacao_demais_pp;7,486444468558027
+5208608;Goianésia;GO;1539,47;variacao_demais_pp;8,446818817710364
+5209101;Goiatuba;GO;1689,55;variacao_demais_pp;6,779809709437471
+5208905;Goiás;GO;1718,77;variacao_demais_pp;6,661062895668099
+5208707;Goiânia;GO;2668,8;variacao_demais_pp;6,26602867059318
+5209150;Gouvelândia;GO;1288,3;variacao_demais_pp;3,7391040815850776
+5209200;Guapó;GO;1227,07;variacao_demais_pp;11,492325974628095
+5209408;Guarani de Goiás;GO;916,72;variacao_demais_pp;25,98104935571811
+5209291;Guaraíta;GO;1292,35;variacao_demais_pp;6,562740656004907
+5209457;Guarinos;GO;1100,76;variacao_demais_pp;7,716095064913095
+5209606;Heitoraí;GO;1315,65;variacao_demais_pp;4,717155525948747
+5209705;Hidrolândia;GO;1626,34;variacao_demais_pp;18,272014769230367
+5209903;Iaciara;GO;919,34;variacao_demais_pp;15,001389129573763
+5209937;Inaciolândia;GO;1249,96;variacao_demais_pp;6,318238246498937
+5209952;Indiara;GO;1441,09;variacao_demais_pp;6,601471163256588
+5210000;Inhumas;GO;1498,36;variacao_demais_pp;10,036287229313407
+5210109;Ipameri;GO;1527,05;variacao_demais_pp;6,740367917610643
+5210158;Ipiranga de Goiás;GO;1315,82;variacao_demais_pp;4,063532954176712
+5210208;Iporá;GO;1748,63;variacao_demais_pp;6,615701754940112
+5210307;Israelândia;GO;1254,54;variacao_demais_pp;8,46782854162192
+5210406;Itaberaí;GO;1421,51;variacao_demais_pp;8,222237681826574
+5210562;Itaguari;GO;1331,54;variacao_demais_pp;11,499468273661822
+5210604;Itaguaru;GO;1127,42;variacao_demais_pp;5,456255879586078
+5210802;Itajá;GO;1582,01;variacao_demais_pp;9,103125401328615
+5210901;Itapaci;GO;1335,74;variacao_demais_pp;5,309837672664677
+5211008;Itapirapuã;GO;1503,44;variacao_demais_pp;9,1793443452762
+5211206;Itapuranga;GO;1371,33;variacao_demais_pp;8,303793452131407
+5211305;Itarumã;GO;1776,07;variacao_demais_pp;4,00035534102818
+5211404;Itauçu;GO;1451,46;variacao_demais_pp;6,433773994709705
+5211503;Itumbiara;GO;1838,9;variacao_demais_pp;5,498637410790277
+5211602;Ivolândia;GO;1548,54;variacao_demais_pp;9,80150450200833
+5211701;Jandaia;GO;1620,89;variacao_demais_pp;3,832904724115984
+5211800;Jaraguá;GO;1313,47;variacao_demais_pp;10,077542751122856
+5211909;Jataí;GO;1818,86;variacao_demais_pp;4,568853159074384
+5212006;Jaupaci;GO;994,09;variacao_demais_pp;9,863356575485913
+5212055;Jesúpolis;GO;1290,01;variacao_demais_pp;13,022194325041987
+5212105;Joviânia;GO;1785,45;variacao_demais_pp;4,253885320297765
+5212204;Jussara;GO;1661,84;variacao_demais_pp;6,784831071041472
+5212253;Lagoa Santa;GO;1385,97;variacao_demais_pp;7,520841471020481
+5212303;Leopoldo de Bulhões;GO;1248,93;variacao_demais_pp;7,764714268220291
+5212501;Luziânia;GO;1154,28;variacao_demais_pp;9,400563222943441
+5212600;Mairipotaba;GO;1624,03;variacao_demais_pp;12,679700360972777
+5212808;Mara Rosa;GO;1531,62;variacao_demais_pp;11,204121815740429
+5212907;Marzagão;GO;1499,44;variacao_demais_pp;10,514637581099628
+5212956;Matrinchã;GO;1160,03;variacao_demais_pp;12,891024033701326
+5213004;Maurilândia;GO;1294,83;variacao_demais_pp;4,9223208464971675
+5213053;Mimoso de Goiás;GO;1104,6;variacao_demais_pp;10,279799237045038
+5213087;Minaçu;GO;1290,17;variacao_demais_pp;6,587022905708155
+5213103;Mineiros;GO;1576,3;variacao_demais_pp;5,403432503401124
+5213400;Moiporá;GO;1576,61;variacao_demais_pp;10,783128685574246
+5213509;Monte Alegre de Goiás;GO;817,02;variacao_demais_pp;12,747304190062115
+5213707;Montes Claros de Goiás;GO;1724,65;variacao_demais_pp;5,77704336956382
+5213772;Montividiu do Norte;GO;1049,67;variacao_demais_pp;7,7925358234302005
+5213806;Morrinhos;GO;1637,6;variacao_demais_pp;8,443632229942942
+5213855;Morro Agudo de Goiás;GO;1081,81;variacao_demais_pp;11,349173994913908
+5213905;Mossâmedes;GO;1488,19;variacao_demais_pp;8,934556505991846
+5214002;Mozarlândia;GO;1506,16;variacao_demais_pp;9,725983696002425
+5214051;Mundo Novo;GO;1347,87;variacao_demais_pp;5,568475112532547
+5214101;Mutunópolis;GO;1101,7;variacao_demais_pp;17,019698455384795
+5214408;Nazário;GO;1255,13;variacao_demais_pp;5,703767771919679
+5214507;Nerópolis;GO;1390,6;variacao_demais_pp;8,458083099793207
+5214606;Niquelândia;GO;1385,45;variacao_demais_pp;11,177372979887505
+5214705;Nova América;GO;1100,11;variacao_demais_pp;19,025829987717465
+5214804;Nova Aurora;GO;1465,6;variacao_demais_pp;4,7355813524967765
+5214838;Nova Crixás;GO;1606,5;variacao_demais_pp;7,924211137582158
+5214861;Nova Glória;GO;1215,39;variacao_demais_pp;6,890134212896157
+5214879;Nova Iguaçu de Goiás;GO;1397,76;variacao_demais_pp;9,078595429929104
+5214903;Nova Roma;GO;1060,47;variacao_demais_pp;18,50840058620482
+5215009;Nova Veneza;GO;1427,24;variacao_demais_pp;9,22598737209878
+5215207;Novo Brasil;GO;1369,21;variacao_demais_pp;6,886861774131727
+5215231;Novo Gama;GO;1000,39;variacao_demais_pp;5,5146321651122525
+5215256;Novo Planalto;GO;1129,16;variacao_demais_pp;5,731629736165234
+5215306;Orizona;GO;1855,19;variacao_demais_pp;8,986893804751544
+5215405;Ouro Verde de Goiás;GO;1332,08;variacao_demais_pp;10,789525786752066
+5215504;Ouvidor;GO;1528,14;variacao_demais_pp;7,105504187610543
+5215603;Padre Bernardo;GO;984,91;variacao_demais_pp;7,0546498861620055
+5215652;Palestina de Goiás;GO;1405,74;variacao_demais_pp;7,788428869481178
+5215702;Palmeiras de Goiás;GO;1337,68;variacao_demais_pp;4,605005564621389
+5215801;Palmelo;GO;1688,91;variacao_demais_pp;8,36434185781939
+5215900;Palminópolis;GO;1410,92;variacao_demais_pp;8,352523515902522
+5216007;Panamá;GO;1380,71;variacao_demais_pp;8,200392670462636
+5216304;Paranaiguara;GO;1222,1;variacao_demais_pp;6,1866641541921
+5216403;Paraúna;GO;1539,7;variacao_demais_pp;4,795850324298757
+5216452;Perolândia;GO;1469,08;variacao_demais_pp;8,444821324509626
+5216809;Petrolina de Goiás;GO;1336,02;variacao_demais_pp;5,283009647591285
+5216908;Pilar de Goiás;GO;1090,5;variacao_demais_pp;6,6837500984538
+5217104;Piracanjuba;GO;1876,46;variacao_demais_pp;7,703445536353046
+5217203;Piranhas;GO;1598,1;variacao_demais_pp;8,589785855647955
+5217302;Pirenópolis;GO;1492,76;variacao_demais_pp;7,0208944732955665
+5217401;Pires do Rio;GO;1745,69;variacao_demais_pp;5,242247958360271
+5217609;Planaltina;GO;996,1;variacao_demais_pp;5,285294323115439
+5217708;Pontalina;GO;1692,99;variacao_demais_pp;8,02372017331647
+5218003;Porangatu;GO;1524,5;variacao_demais_pp;4,762650505605712
+5218052;Porteirão;GO;1696,91;variacao_demais_pp;5,588197634758498
+5218300;Posse;GO;1333,77;variacao_demais_pp;7,21028054243754
+5218391;Professor Jamil;GO;1453,05;variacao_demais_pp;9,48365352630687
+5218508;Quirinópolis;GO;1722,78;variacao_demais_pp;5,65459820064219
+5218607;Rialma;GO;1469,23;variacao_demais_pp;5,72490461802764
+5218706;Rianápolis;GO;1482,64;variacao_demais_pp;7,814428026251771
+5218789;Rio Quente;GO;1613,63;variacao_demais_pp;10,596060866882251
+5218904;Rubiataba;GO;1478,55;variacao_demais_pp;9,164966519308708
+5219001;Sanclerlândia;GO;1561,85;variacao_demais_pp;5,725288102466402
+5219100;Santa Bárbara de Goiás;GO;1408,78;variacao_demais_pp;9,738741235150961
+5219209;Santa Cruz de Goiás;GO;1776,3;variacao_demais_pp;6,6436423054070115
+5219258;Santa Fé de Goiás;GO;1530,95;variacao_demais_pp;11,580806045955121
+5219308;Santa Helena de Goiás;GO;1538,33;variacao_demais_pp;4,065651370056419
+5219357;Santa Isabel;GO;1333,06;variacao_demais_pp;4,844433474603676
+5219407;Santa Rita do Araguaia;GO;1156,18;variacao_demais_pp;6,999552171965965
+5219456;Santa Rita do Novo Destino;GO;961,7;variacao_demais_pp;9,917326204152218
+5219506;Santa Rosa de Goiás;GO;1247,28;variacao_demais_pp;8,426074767593251
+5219704;Santa Terezinha de Goiás;GO;1239,58;variacao_demais_pp;6,645193586795452
+5219712;Santo Antônio da Barra;GO;1279,99;variacao_demais_pp;5,8065069044986215
+5219738;Santo Antônio de Goiás;GO;1735,6;variacao_demais_pp;6,981402858338814
+5219753;Santo Antônio do Descoberto;GO;1046,54;variacao_demais_pp;5,163225901675482
+5220454;Senador Canedo;GO;1346,08;variacao_demais_pp;8,886332924726453
+5220504;Serranópolis;GO;1440,72;variacao_demais_pp;4,879345612421969
+5220603;Silvânia;GO;1585,22;variacao_demais_pp;5,12129745134783
+5220686;Simolândia;GO;955,32;variacao_demais_pp;6,722145662774523
+5219803;São Domingos;GO;952,58;variacao_demais_pp;17,57358347979737
+5219902;São Francisco de Goiás;GO;1112,78;variacao_demais_pp;9,343528042045342
+5220009;São João d'Aliança;GO;915,03;variacao_demais_pp;9,437684066713501
+5220058;São João da Paraúna;GO;1629,3;variacao_demais_pp;10,78593100107164
+5220157;São Luiz do Norte;GO;1233,48;variacao_demais_pp;11,61172333502849
+5220108;São Luís de Montes Belos;GO;1873,64;variacao_demais_pp;5,565286896918822
+5220207;São Miguel do Araguaia;GO;1608,32;variacao_demais_pp;6,433445129718696
+5220264;São Miguel do Passa Quatro;GO;1824,82;variacao_demais_pp;11,325501904385353
+5220280;São Patrício;GO;1242,99;variacao_demais_pp;8,110170547357347
+5220405;São Simão;GO;1403,26;variacao_demais_pp;4,201864366851708
+5220702;Sítio d'Abadia;GO;1224,18;variacao_demais_pp;9,159773558149123
+5221007;Taquaral de Goiás;GO;1406,18;variacao_demais_pp;4,8411881494685005
+5221080;Teresina de Goiás;GO;1007,11;variacao_demais_pp;9,424160010279031
+5221197;Terezópolis de Goiás;GO;1205,2;variacao_demais_pp;9,8973887746101
+5221403;Trindade;GO;1355,44;variacao_demais_pp;10,401909949271646
+5221452;Trombas;GO;1118,1;variacao_demais_pp;5,992875202300133
+5221304;Três Ranchos;GO;1577,47;variacao_demais_pp;8,620659107016298
+5221502;Turvânia;GO;1413,92;variacao_demais_pp;5,345737309245516
+5221577;Uirapuru;GO;1187,62;variacao_demais_pp;12,054094595228051
+5221700;Uruana;GO;1422,2;variacao_demais_pp;6,984964811260395
+5221601;Uruaçu;GO;1578,46;variacao_demais_pp;6,021275400772289
+5221809;Urutaí;GO;1587,02;variacao_demais_pp;10,382964794128156
+5221858;Valparaíso de Goiás;GO;1444,85;variacao_demais_pp;6,432763541766716
+5221908;Varjão;GO;1544,18;variacao_demais_pp;10,435285561424012
+5222005;Vianópolis;GO;1763,05;variacao_demais_pp;5,86299086953454
+5222054;Vicentinópolis;GO;1340,26;variacao_demais_pp;5,096418911477785
+5222203;Vila Boa;GO;884,85;variacao_demais_pp;10,745153933418067
+5222302;Vila Propício;GO;1212,43;variacao_demais_pp;18,893570807748986
+5200175;Água Fria de Goiás;GO;1067,37;variacao_demais_pp;13,537877582290813
+5200209;Água Limpa;GO;1517,07;variacao_demais_pp;8,349903777146956
+5200258;Águas Lindas de Goiás;GO;1027,34;variacao_demais_pp;6,391560982585454
+3108206;Bonfinópolis de Minas;MG;1492,57;variacao_demais_pp;3,124832729964478
+3108552;Brasilândia de Minas;MG;1225,72;variacao_demais_pp;3,593607831159641
+3109808;Cachoeira Dourada;MG;1536,12;variacao_demais_pp;4,058414077291458
+3113503;Carbonita;MG;1075,86;variacao_demais_pp;3,6628655529395884
+3115359;Catas Altas;MG;1448,8;variacao_demais_pp;3,938106266111072
+3128105;Guapé;MG;1354,23;variacao_demais_pp;3,7162940776432114
+3130408;Ijaci;MG;1167,67;variacao_demais_pp;-3,827570120086671
+3132503;Itamarandiba;MG;1041,12;variacao_demais_pp;5,1053754708094745
+3135407;Jeceaba;MG;1320,57;variacao_demais_pp;3,6566901453115594
+3137908;Lamim;MG;991,2;variacao_demais_pp;3,3331615526681713
+3143708;Morro do Pilar;MG;866,26;variacao_demais_pp;3,42680853369463
+3149606;Pequi;MG;1495,68;variacao_demais_pp;4,056594618066626
+3152808;Prata;MG;1557,71;variacao_demais_pp;4,722227784278129
+3153301;Presidente Kubitschek;MG;842,67;variacao_demais_pp;3,796921145368163
+3154457;Riachinho;MG;1056,93;variacao_demais_pp;3,489115048703934
+3171071;Veredinha;MG;898,68;variacao_demais_pp;3,1076825202023164
+5005103;Jateí;MS;1424,47;variacao_demais_pp;-4,263330277483572
+5103106;Cocalinho;MT;1466,11;variacao_demais_pp;4,825229252607091
+1500206;Acará;PA;505,33;variacao_demais_pp;-3,5316511043719476
+1500305;Afuá;PA;476,09;variacao_demais_pp;-5,52779241091354
+1500909;Augusto Corrêa;PA;479,94;variacao_demais_pp;-3,742087721455423
+1502004;Cachoeira do Arari;PA;488,54;variacao_demais_pp;-3,7674233182140764
+1502509;Chaves;PA;584,29;variacao_demais_pp;-4,725037962201746
+1502608;Colares;PA;655,87;variacao_demais_pp;-3,669203453846415
+1504000;Limoeiro do Ajuru;PA;463,89;variacao_demais_pp;-3,817645041229779
+1504406;Marapanim;PA;576,69;variacao_demais_pp;-3,6250673188046094
+1507201;São Domingos do Capim;PA;520,37;variacao_demais_pp;-3,4911855950525004
+2612471;Santa Cruz da Baixa Verde;PE;629,41;variacao_demais_pp;3,1376816634108877
+2202075;Cajazeiras do Piauí;PI;630,48;variacao_demais_pp;-3,56387848955971
+2207306;Paes Landim;PI;709,55;variacao_demais_pp;-4,153646250545788
+4103958;Campina do Simão;PR;1316,21;variacao_demais_pp;3,940289281161208
+2410207;Portalegre;RN;910,62;variacao_demais_pp;-3,702490620797186
+4300554;Alto Alegre;RS;1652,45;variacao_demais_pp;-4,88463363325468
+4300638;Amaral Ferrador;RS;1018,29;variacao_demais_pp;-3,638301692261482
+4301958;Barra Funda;RS;1991,52;variacao_demais_pp;-5,034559252772913
+4303400;Caiçara;RS;2241,76;variacao_demais_pp;-3,5102039021429983
+4304101;Campos Borges;RS;1859,44;variacao_demais_pp;-6,78716817479925
+4304614;Canudos do Vale;RS;1812,7;variacao_demais_pp;3,9898283534647163
+4308409;Formigueiro;RS;1436,99;variacao_demais_pp;-3,579909318535563
+4309555;Harmonia;RS;2119,47;variacao_demais_pp;3,6228243494146977
+4310553;Itacurubi;RS;1298,07;variacao_demais_pp;-3,654953573059495
+4310751;Ivorá;RS;1960,11;variacao_demais_pp;-7,544278135887444
+4311254;Lagoão;RS;1280,03;variacao_demais_pp;3,0808995308612284
+4311627;Lindolfo Collor;RS;1516,47;variacao_demais_pp;3,353598914699056
+4313102;Nova Palma;RS;1829,37;variacao_demais_pp;-3,625116580020048
+4314456;Pinhal;RS;1426,23;variacao_demais_pp;-5,131836744328776
+4314464;Pinhal da Serra;RS;1382,28;variacao_demais_pp;-5,1724692245864885
+4314787;Ponte Preta;RS;2431,26;variacao_demais_pp;-5,081045105094739
+4315172;Protásio Alves;RS;2219,02;variacao_demais_pp;-3,5369052079430503
+4315503;Restinga Sêca;RS;1470,95;variacao_demais_pp;-3,579432836353165
+4318614;São José do Sul;RS;1684,96;variacao_demais_pp;3,2855881574436108
+4321352;Tavares;RS;1361,72;variacao_demais_pp;-6,672846614705368
+4321626;Travesseiro;RS;1637,11;variacao_demais_pp;3,364897580742089
+4322327;Turuçu;RS;1599,23;variacao_demais_pp;-5,241210661264861
+4322541;Vale Real;RS;1927,06;variacao_demais_pp;3,124764907433371
+4200051;Abdon Batista;SC;2127,38;variacao_demais_pp;-5,183880719931863
+4202131;Bela Vista do Toldo;SC;1195,56;variacao_demais_pp;-3,942168043824508
+4203253;Capão Alto;SC;1338,98;variacao_demais_pp;-4,598282532069854
+4204756;Cunhataí;SC;2169,22;variacao_demais_pp;-3,7930864380233587
+4207700;Ipumirim;SC;2372,79;variacao_demais_pp;3,2595990023360786
+4209201;Lacerdópolis;SC;2588,1;variacao_demais_pp;-3,938339943302722
+4214607;Rio do Oeste;SC;2489,7;variacao_demais_pp;3,4793016738970177
+3503356;Arco-Íris;SP;1178,32;variacao_demais_pp;-3,5433428882079667
+3505351;Barra do Chapéu;SP;888,5;variacao_demais_pp;-5,424617865565685
+3512001;Colina;SP;1572,33;variacao_demais_pp;11,201996760572271
+3526308;Lagoinha;SP;1368,11;variacao_demais_pp;-5,611336453985512
+3527256;Lourdes;SP;1400,55;variacao_demais_pp;3,732886831478381
+3548807;São Caetano do Sul;SP;3884,58;variacao_demais_pp;-3,8625683176871757
+1705557;Combinado;TO;1156,96;variacao_demais_pp;3,3014558107167717
+1712157;Lavandeira;TO;904,21;variacao_demais_pp;3,2580191842754003
+1715150;Novo Alegre;TO;1123,63;variacao_demais_pp;5,867053426830145
